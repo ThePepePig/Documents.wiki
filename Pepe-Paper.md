@@ -2,7 +2,7 @@
 
 Hi friends!
 
-![](https://imgur.com/6VPMUUq)
+![](https://i.imgur.com/6VPMUUq.jpg)
 
 I'm Pepe Pig! 
 
