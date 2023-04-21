@@ -2,6 +2,8 @@
 
 Hi friends!
 
+![](https://imgur.com/6VPMUUq)
+
 I'm Pepe Pig! 
 
 Check this paper I wrote! We go over the purpose of our existence and how we work as an ecosystem! 
